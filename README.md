@@ -103,4 +103,4 @@ All `/api/goals` routes require an `Authorization: Bearer <token>` header.
 
 ## 🙌 Credits
 
-Built by [Mohamed Gado](https://mohamedgado.com).
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/mern-goalsetter)).
